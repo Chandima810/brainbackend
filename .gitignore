@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database files
+data.db
+
+# Environment variables
+.env
+
+# Optional: IDE/editor settings
+.vscode/
+.idea/
